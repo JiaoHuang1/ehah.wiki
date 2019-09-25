@@ -1,3 +1,2 @@
 ### Database Schema
-`_Users_`
-***
+`### Users`
