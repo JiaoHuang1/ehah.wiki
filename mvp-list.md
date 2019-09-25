@@ -1,12 +1,12 @@
-MVP List
-Ehah, a Yelp clone, is a business directory service and review forum that allows users to view and make reviews on a business.
+# MVP List
+### Ehah, a Yelp clone, is a business directory service and review forum that allows users to view and make reviews on a business.
 
-1. Hosting on Heroku (10/01/2019)
-2. New account creation, login, and guest/demo login (10/02/2019, 2 days)
-Users can sign up, sign in, log out
-Users can use a demo login to try the site
-Users can't use certain features without logging in (creating chirps & likes)
-3. Business Page (10/04/2019, 2 days)
+## 1. Hosting on Heroku (10/01/2019)
+## 2. New account creation, login, and guest/demo login (10/02/2019, 2 days)
+* Users can sign up, sign in, log out
+* Users can use a demo login to try the site
+* Users can't use certain features without logging in (creating chirps & likes)
+## 3. Business Page (10/04/2019, 2 days)
 Anyone can visit a business show page
 Business show page will show the business name, average review, number of reviews, $$$, menu, location(with map in 6) and hours
 4. Search and filter (10/06/2019, 2 days)
