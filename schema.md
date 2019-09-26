@@ -18,7 +18,7 @@
 |  column name  | data type |          details          |
 |:-------------:|:---------:|:-------------------------:|
 |      `id`     |  integer  |   not null, primary key   |
-|     `name`    |   string  | not null, indexed, unique |
+|    `bizname`  |   string  | not null, indexed, unique |
 |   `category`  |   array   |          not null         |
 |   `address`   |   string  |                           |
 |     `city`    |   string  |     not null, indexed     |
@@ -28,3 +28,5 @@
 |    `hours`    |   string  |                           |
 |  `created_at` |  datetime |          not null         |
 |  `update_at`  |  datetime |          not null         |
+* index on `bizname, unique: true`
+* index on `city`
