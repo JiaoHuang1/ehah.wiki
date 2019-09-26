@@ -13,3 +13,18 @@
 * index on `username, unique: true`
 * index on `email, unique: true`
 * index on `session_token, unique: true`
+
+### `Business`
+|  column name  | data type |          details          |
+|:-------------:|:---------:|:-------------------------:|
+|      `id`     |  integer  |   not null, primary key   |
+|     `name`    |   string  | not null, indexed, unique |
+|   `category`  |   array   |          not null         |
+|   `address`   |   string  |                           |
+|     `city`    |   string  |     not null, indexed     |
+|    `state`    |   string  |                           |
+|     `zip`     |   string  |                           |
+|   `website`   |   string  |                           |
+|    `hours`    |   string  |                           |
+|  `created_at` |  datetime |          not null         |
+|  `update_at`  |  datetime |          not null         |
