@@ -16,8 +16,10 @@ Ehah, a Yelp clone, is a business directory service and review forum that allows
 ### 5. reviews and ratings (10/08/2018, 2 day)
 * Logged in can write a review
 * Logged in user can add a photo
-* Logged in user can save a business page
+* Logged in user can rate a business' service
+* Logged in user can rate a business' price
 * average review should change when a new review is given
+* average rate of pricing should change when a rating is giving
 ### 6. Map (10/10/2018, 1 day)
 * on business page show, the location should show the map with the business address on the center of the map.
 * when someone search the list of businesses, the index page should show a map of all listed business.
