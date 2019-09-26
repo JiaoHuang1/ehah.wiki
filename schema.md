@@ -1,5 +1,5 @@
 ### Database Schema
-### `Users`
+### `User`
 
 |    column name    | data type |          details          |
 |:-----------------:|:---------:|:-------------------------:|
@@ -15,10 +15,11 @@
 * index on `session_token, unique: true`
 
 ### `Business`
+
 |  column name  | data type |          details          |
 |:-------------:|:---------:|:-------------------------:|
 |      `id`     |  integer  |   not null, primary key   |
-|    `bizname`  |   string  | not null, indexed, unique |
+|`business_name`|   string  | not null, indexed, unique |
 |   `category`  |   array   |          not null         |
 |   `address`   |   string  |                           |
 |     `city`    |   string  |     not null, indexed     |
@@ -28,5 +29,21 @@
 |    `hours`    |   string  |                           |
 |  `created_at` |  datetime |          not null         |
 |  `update_at`  |  datetime |          not null         |
-* index on `bizname, unique: true`
+* index on `business_name, unique: true`
 * index on `city`
+
+### `Comment`
+
+|  column name  | data type |        details        |
+|:-------------:|:---------:|:---------------------:|
+|      `id`     |  integer  | not null, primary key |
+|    `rating`   |  integer  |        not null       |
+|     `body`    |    text   |        not null       |
+|   `img_url`   |   string  |                       |
+|   `user_id`   |  integer  |        not null       |
+| `business_id` |  integer  |        not null       |
+|  `created_at` |  datetime |        not null       |
+|  `update_at`  |  datetime |        not null       |
+
+
+
