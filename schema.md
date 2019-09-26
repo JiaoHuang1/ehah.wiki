@@ -19,7 +19,7 @@
 |  column name  | data type |          details          |
 |:-------------:|:---------:|:-------------------------:|
 |      `id`     |  integer  |   not null, primary key   |
-|`business_name`|   string  | not null, indexed, unique |
+|`business_name`|   string  |     not null, indexed     |
 |   `category`  |   array   |          not null         |
 |   `address`   |   string  |                           |
 |     `city`    |   string  |     not null, indexed     |
@@ -29,7 +29,8 @@
 |    `hours`    |   string  |                           |
 |  `created_at` |  datetime |          not null         |
 |  `update_at`  |  datetime |          not null         |
-* index on `business_name, unique: true`
+* index on `business_name`
+* index on `[business_name address city state zip], unique: true` 
 * index on `city`
 
 ### `Comment`
