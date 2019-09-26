@@ -41,10 +41,10 @@
 |    `rating`   |  integer  |        not null       |
 |     `body`    |    text   |        not null       |
 |   `img_url`   |   string  |                       |
+|   `pricing`   |  integer  |        not null       |
 |   `user_id`   |  integer  |        not null       |
 | `business_id` |  integer  |        not null       |
 |  `created_at` |  datetime |        not null       |
 |  `update_at`  |  datetime |        not null       |
-
 
 
