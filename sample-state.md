@@ -116,7 +116,15 @@
         business_id: 2,
         category_id: 4,   
       },
-    },
-  }
+    }
+  },
+  ui: {
+    loading: true/false
+  },
+  errors: {
+    login: ["Incorrect username/password combination"],
+    commentForm: ["you must select a rating, comment can't be blank"],
+  },
+  session: { currentUserId: 25 },
 }
 ```
