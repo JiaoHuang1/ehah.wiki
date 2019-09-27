@@ -43,10 +43,12 @@
 |      `id`     |  integer  | not null, primary key |
 |    `rating`   |  integer  |        not null       |
 |     `body`    |    text   |        not null       |
-|   `user_id`   |  integer  |        not null       |
-| `business_id` |  integer  |        not null       |
+|   `user_id`   |  integer  |    not null, indexed  |
+| `business_id` |  integer  |    not null, indexed  |
 |  `created_at` |  datetime |        not null       |
 |  `update_at`  |  datetime |        not null       |
+* index on `user_id`
+* index on `business_id`
 
 ### `Categories`
 
@@ -54,4 +56,17 @@
 |:--------------------:|:---------:|:---------------------:|
 |         `id`         |  integer  | not null, primary key |
 |      `category`      |   string  |   not null, indexed   |
-* index on `category`
+* index on `category unique: true`
+
+### `Business-Category-Join`
+
+|  column name  | data type |        details        |
+|:-------------:|:---------:|:---------------------:|
+|      `id`     |  integer  | not null, primary key |
+| `category_id` |  integer  |   not null, indexed   |
+| `business_id` |  integer  |   not null, indexed   |
+|  `create_at`  |  datetime |        not null       |
+|  `update_at`  |  datetime |        not null       |
+* index on `category_id`
+* index on `business_id`
+* index on `[category_id business_id] unique: true`
