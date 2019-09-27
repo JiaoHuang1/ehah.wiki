@@ -18,26 +18,32 @@
     business: {
       11: {
         id: 11,
-        business_name: "Burger Queen",
-        category: "Restaurant",
-        address: "110 washington st",
-        city: New York,
-        state: NY,
-        zip: 10038,
-        website: "burgerqueen.com"
-        hours: {Mon: 10am-10pm, Tue: 10am-10pm, Wed: 10am-10pm, Thur: 10am-10pm, Fri: 10am-10pm, Sat: 10am-12pm, Sun: 11am-6pm}
-        commentsIds: [2, 3],        
+        business_name: "Burger King",
+        address: "110 washington st, New York, NY, 10038",
+        longitude: -74.147670,
+        latitude: 40.743570,
+        website: "burgerking.com",
+        img_url: "app/assets/image/pic1.jpg",
+        pricing: 3,
+        weekday_open_hours: 10:00:00,
+        weekday_close_hours: 23:00:00,
+        weekend_open_hours: 11:00:00,
+        weekend_close_hours: 18:00:00,
+        commentsIds: [2, 3],    
       },
       25: {
         id: 25,
-        business_name: "BOB'S Roof Repair",
-        category: "Home Service",
-        address: "74 Bergen st",
-        city: Livingston,
-        state: NJ,
-        zip: 07039,
-        website: "bobsroofrepair.com"
-        hours: {Mon: 10am-5pm, Tue: 10am-5pm, Wed: 10am-5pm, Thur: 10am-5pm, Fri: 10am-5pm, Sat: 10am-12pm, Sun: closed}
+        business_name: "Joe's Roof Repair",
+        address: "111 washington st, Livingston, NJ, 07039",
+        longitude: -75.147670,
+        latitude: 41.743570,
+        website: "joesroofrepair.com",
+        img_url: "app/assets/image/pic2.jpg",
+        pricing: 5,
+        weekday_open_hours: 11:00:00,
+        weekday_close_hours: 18:00:00,
+        weekend_open_hours: closed,
+        weekend_close_hours: "",
         commentsIds: [1, 4],   
       },
     },
@@ -73,6 +79,42 @@
         pricing: 1, 
         user_id: 2,
         business_id: 25,    
+      },
+    },
+    categories: {
+      1: {
+        id: 1,
+        category: "Restaurant",      
+      },
+      2: {
+        id: 2,
+        category: "Fast Food",  
+      },
+      3: {
+        id: 3,
+        category: "Home Service",  
+      },
+      4: {
+        id: 4,
+        category: "Home Improvment",  
+      },
+    },
+    Business_categories: {
+      1: {
+        business_id: 1,
+        category_id: 1,      
+      },
+      2: {
+        business_id: 1,
+        category_id: 2,   
+      },
+      3: {
+        business_id: 2,
+        category_id: 3,   
+      },
+      4: {
+        business_id: 2,
+        category_id: 4,   
       },
     },
   }
