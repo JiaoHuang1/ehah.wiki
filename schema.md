@@ -58,7 +58,7 @@
 |      `category`      |   string  |   not null, indexed   |
 * index on `category unique: true`
 
-### `Business-Category-Join`
+### `Business_categories`
 
 |  column name  | data type |        details        |
 |:-------------:|:---------:|:---------------------:|
