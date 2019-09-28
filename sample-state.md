@@ -23,13 +23,14 @@
         longitude: -74.147670,
         latitude: 40.743570,
         website: "burgerking.com",
-        img_url: "app/assets/image/pic1.jpg",
+        img_urls: ["app/assets/image/pic1.jpg",  "app/assets/image/pic2.jpg"]
         pricing: 3,
         weekday_open_hours: 10:00:00,
         weekday_close_hours: 23:00:00,
         weekend_open_hours: 11:00:00,
         weekend_close_hours: 18:00:00,
-        commentsIds: [2, 3],    
+        commentsIds: [2, 3],
+        categoriesIds: [3, 4],
       },
       25: {
         id: 25,
@@ -38,13 +39,14 @@
         longitude: -75.147670,
         latitude: 41.743570,
         website: "joesroofrepair.com",
-        img_url: "app/assets/image/pic2.jpg",
+        img_urls: ["app/assets/image/pic3.jpg",  "app/assets/image/pic4.jpg"]
         pricing: 5,
         weekday_open_hours: 11:00:00,
         weekday_close_hours: 18:00:00,
         weekend_open_hours: closed,
         weekend_close_hours: "",
-        commentsIds: [1, 4],   
+        commentsIds: [1, 4], 
+        categoriesIds: [3, 4],
       },
     },
     comments: {
@@ -99,24 +101,6 @@
         category: "Home Improvment",  
       },
     },
-    Business_categories: {
-      1: {
-        business_id: 1,
-        category_id: 1,      
-      },
-      2: {
-        business_id: 1,
-        category_id: 2,   
-      },
-      3: {
-        business_id: 2,
-        category_id: 3,   
-      },
-      4: {
-        business_id: 2,
-        category_id: 4,   
-      },
-    }
   },
   ui: {
     loading: true/false
