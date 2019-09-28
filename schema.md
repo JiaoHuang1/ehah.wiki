@@ -23,8 +23,7 @@
 |       `address`      |   string  |        not null       |
 |      `latitude`      |   float   |        not null       |
 |      `longitude`     |   float   |        not null       |
-|       `img_url`      |   string  |        not null       |
-|       `pricing`      |  integer  |        not null       |
+|    `price rating`    |   string  |        not null       |
 |  `weekday_open_hour` |    time   |                       |
 | `weekday_close_hour` |    time   |                       |
 |  `weekend_open_hour` |    time   |                       |
@@ -56,6 +55,8 @@
 |:--------------------:|:---------:|:---------------------:|
 |         `id`         |  integer  | not null, primary key |
 |      `category`      |   string  |   not null, indexed   |
+|      `create_at`     |  datetime |        not null       |
+|      `update_at`     |  datetime |        not null       |
 * index on `category unique: true`
 
 ### `Business_categories`
