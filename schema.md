@@ -24,6 +24,7 @@
 |      `latitude`      |   float   |        not null       |
 |      `longitude`     |   float   |        not null       |
 |    `price rating`    |   string  |        not null       |
+|     `description`    |    text   |        not null       |
 |  `weekday_open_hour` |    time   |                       |
 | `weekday_close_hour` |    time   |                       |
 |  `weekend_open_hour` |    time   |                       |
